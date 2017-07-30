@@ -1,7 +1,7 @@
 # Documentation
 
 The complete documentation can be found at http://helma.org.
-This WIKI page only documents the changes made to Helma since version 1.7.3.
+This WIKI page only documents the changes made to Helma since version 1.7.3 (starting with commit [06b00be7ad05776833b9e0ffb5f5721ce741081d](https://github.com/zoesolutions/helma/commit/06b00be7ad05776833b9e0ffb5f5721ce741081d)).
 
 ## Server and Application Properties
 
