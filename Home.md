@@ -17,3 +17,10 @@ This WIKI page only documents the changes made to Helma since version 1.7.3 (sta
 </tr>
 </tbody>
 </table>
+
+## Actions
+
+Naming schema has been extended to distinguish AJAX from non-AJAX actions. The new options are:
+* _action_ajax
+* _action_ajax_get
+* _action_ajax_post
