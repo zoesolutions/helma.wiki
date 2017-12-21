@@ -16,6 +16,9 @@ This WIKI page only documents the changes made to Helma since version 1.7.3 (sta
 <td>updateDelay</td><td>server</td><td>0</td><td>The time in milliseconds to wait, before trying to update prototypes. The default value of 0 milliseconds (i.e. not to wait at all) is ideal for development, higher values significantly improve performance at the cost of delayed updates, which might however not be an issue in e.g. production.</td>
 </tr>
 <tr>
+<td><strike>httpOnlySessionCookie</strike></td><td>app</td><td>true</td><td>Replaced by cookies.httpOnly</td>
+</tr>
+<tr>
 <td>cookies.httpOnly</td><td>app</td><td>true</td><td></td>
 </tr>
 <tr>
