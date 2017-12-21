@@ -22,10 +22,10 @@ This WIKI page only documents the changes made to Helma since version 1.7.3 (sta
 <td>cookies.secure</td><td>app</td><td>true</td><td></td>
 </tr>
 <tr>
-<td>imageGenerator</td><td>server</td><td>true</td><td></td>
+<td>imageGenerator</td><td>server</td><td>javax.imageio.ImageIO</td><td></td>
 </tr>
 <tr>
-<td>commonjs.dir</td><td>app</td><td>true</td><td></td>
+<td>commonjs.dir</td><td>app</td><td>-</td><td></td>
 </tr>
 </tbody>
 </table>
