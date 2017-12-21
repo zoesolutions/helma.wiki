@@ -32,3 +32,7 @@ Java 1.7 and above is needed in order to compile and run Helma.
 ## Scripting Engines
 
 An additional Scripting Engine, Quercus PHP, has been added.
+
+## Connectors
+
+The AJP13 connector has been removed.
