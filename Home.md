@@ -62,7 +62,7 @@ The following global Java functions have been removed:
 * encodeForm
 * stripTags
 
-The dfollowing global Java functions have been added:
+The following global Java functions have been added:
 
 * createObserver
 
