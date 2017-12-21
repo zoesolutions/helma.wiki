@@ -24,6 +24,9 @@ This WIKI page only documents the changes made to Helma since version 1.7.3 (sta
 <tr>
 <td>imageGenerator</td><td>server</td><td>true</td><td></td>
 </tr>
+<tr>
+<td>commonjs.dir</td><td>app</td><td>true</td><td></td>
+</tr>
 </tbody>
 </table>
 
@@ -40,7 +43,8 @@ Java 1.7 and above is needed in order to compile and run Helma.
 
 ## Scripting Engines
 
-An additional Scripting Engine, Quercus PHP, has been added.
+An additional scripting engine, Quercus PHP, has been added.
+The default version for the Rhino scripting engine is now JS 1.8 (180).
 
 ## Connectors
 
