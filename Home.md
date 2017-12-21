@@ -63,3 +63,11 @@ The following global Java functions have been removed:
 * stripTags
 
 Replacement functions are available as JS module.
+
+## Event handlers
+
+The following new event handler functions can be defined:
+
+* onBeforeCommit
+* onCommit
+* onAfterCommit
