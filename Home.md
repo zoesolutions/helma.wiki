@@ -45,3 +45,14 @@ An additional Scripting Engine, Quercus PHP, has been added.
 ## Connectors
 
 The AJP13 connector has been removed.
+
+## Native Global Functions
+
+The following global Java functions have been removed:
+
+* encode
+* encodeXml
+* encodeForm
+* stripTags
+
+Replacement functions are available as JS module.
