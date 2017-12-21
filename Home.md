@@ -24,3 +24,7 @@ Naming schema has been extended to distinguish AJAX from non-AJAX actions. The n
 * _action_ajax
 * _action_ajax_get
 * _action_ajax_post
+
+## Requirements
+
+Java 1.7 and above is needed in order to compile and run Helma.
