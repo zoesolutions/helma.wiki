@@ -21,7 +21,9 @@ This WIKI page only documents the changes made to Helma since version 1.7.3 (sta
 <tr>
 <td>cookies.secure</td><td>app</td><td>true</td><td></td>
 </tr>
-
+<tr>
+<td>imageGenerator</td><td>server</td><td>true</td><td></td>
+</tr>
 </tbody>
 </table>
 
